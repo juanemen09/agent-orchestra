@@ -1,0 +1,98 @@
+{
+  "tuned_on_dev": {
+    "min_coverage": 0.05,
+    "max_sentences_per_part": 2
+  },
+  "dev": {
+    "single-pass": {
+      "n": 16,
+      "parts_found": 0.521,
+      "all_parts_found": 0.25,
+      "expected_terms": 0.385,
+      "unanswerable_part_flagged": 0.0,
+      "whole_answer_refused": 0.062,
+      "grounded": 1.0,
+      "p50_ms": 7.6,
+      "agent_calls": 1
+    },
+    "single-pass-big": {
+      "n": 16,
+      "parts_found": 0.573,
+      "all_parts_found": 0.312,
+      "expected_terms": 0.552,
+      "unanswerable_part_flagged": 0.0,
+      "whole_answer_refused": 0.062,
+      "grounded": 1.0,
+      "p50_ms": 13.2,
+      "agent_calls": 1
+    },
+    "multi-agent": {
+      "n": 16,
+      "parts_found": 0.74,
+      "all_parts_found": 0.562,
+      "expected_terms": 0.49,
+      "unanswerable_part_flagged": 1.0,
+      "whole_answer_refused": 0,
+      "grounded": 1.0,
+      "p50_ms": 20.1,
+      "agent_calls": 5.25
+    },
+    "multi-agent+review": {
+      "n": 16,
+      "parts_found": 0.74,
+      "all_parts_found": 0.562,
+      "expected_terms": 0.49,
+      "unanswerable_part_flagged": 1.0,
+      "whole_answer_refused": 0,
+      "grounded": 1.0,
+      "p50_ms": 25.6,
+      "agent_calls": 5.62
+    }
+  },
+  "test": {
+    "single-pass": {
+      "n": 16,
+      "parts_found": 0.573,
+      "all_parts_found": 0.312,
+      "expected_terms": 0.167,
+      "unanswerable_part_flagged": 0.0,
+      "whole_answer_refused": 0,
+      "grounded": 1.0,
+      "p50_ms": 8.9,
+      "agent_calls": 1
+    },
+    "single-pass-big": {
+      "n": 16,
+      "parts_found": 0.625,
+      "all_parts_found": 0.375,
+      "expected_terms": 0.26,
+      "unanswerable_part_flagged": 0.0,
+      "whole_answer_refused": 0.062,
+      "grounded": 1.0,
+      "p50_ms": 13.6,
+      "agent_calls": 1
+    },
+    "multi-agent": {
+      "n": 16,
+      "parts_found": 0.812,
+      "all_parts_found": 0.562,
+      "expected_terms": 0.26,
+      "unanswerable_part_flagged": 0.25,
+      "whole_answer_refused": 0,
+      "grounded": 1.0,
+      "p50_ms": 26.6,
+      "agent_calls": 5.38
+    },
+    "multi-agent+review": {
+      "n": 16,
+      "parts_found": 0.865,
+      "all_parts_found": 0.688,
+      "expected_terms": 0.26,
+      "unanswerable_part_flagged": 0.25,
+      "whole_answer_refused": 0,
+      "grounded": 1.0,
+      "p50_ms": 24.6,
+      "agent_calls": 5.75
+    }
+  }
+}

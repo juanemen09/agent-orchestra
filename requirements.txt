@@ -1,0 +1,4 @@
+docagent @ git+https://github.com/juanemen09/docagent
+langgraph>=1.0
+pytest>=8
+anthropic>=0.40  # optional: LLM planner

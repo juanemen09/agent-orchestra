@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "agent-orchestra"
+version = "0.1.0"
+description = "Supervisor-led multi-agent system (planner, parallel researchers, writer, reviewer) on LangGraph, evaluated against single-pass RAG"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+dependencies = ["docagent @ git+https://github.com/juanemen09/docagent", "langgraph>=1.0"]
+
+[project.optional-dependencies]
+llm = ["anthropic>=0.40"]
+dev = ["pytest>=8"]
+
+[tool.setuptools]
+packages = ["orchestra"]
